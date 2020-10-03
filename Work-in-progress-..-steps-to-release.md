@@ -9,7 +9,7 @@ This is the last steps to reah out !
 * improving the look  :   
    * ~~adding more sprites~~ **done !**
    * setting the real **niveau max** (max level) for each type of landscape (not all the planet will be the size of everest ;) )
-   * add a complex and beautiful weather forecast system in pixel art (see the demo in ressources - ![pouring rain V1](https://github.com/Aqueuse/Sky-Above-Prototype/blob/master/ressources/pluieV1.gif?raw=true))
+   * add a complex and beautiful weather forecast system in pixel art (see the demo in ressources) ![pouring rain V1](https://github.com/Aqueuse/Sky-Above-Prototype/blob/master/ressources/pluieV1.gif?raw=true)
 
 
 
